@@ -1,4 +1,4 @@
-Welcome to the pureGrid. This project is still very much **a prototype** and therefore contains a number of bugs and lacks obvious features. However the project will be updated regularly so it might be worth keeping an eye on.
+Welcome to the pureGrid. This project is still very much **a prototype** and therefore contains a number of bugs and lacks obvious features. However the project will be updated regularly so it's worth keeping an eye on.
 
 ##What is pureGrid?
 pureGrid is a JavaScript data grid designed to use the minimal amount of JavaScript/HTML possible to render an editable grid. It's fast, lightweight and JavaScript library independent.
