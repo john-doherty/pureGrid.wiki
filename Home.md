@@ -4,11 +4,48 @@ Welcome to the pureGrid. This project is still very much a prototype and therefo
 pureGrid is a JavaScript data grid designed to use the minimal amount of JavaScript/HTML possible to render an editable grid. It's fast, lightweight and JavaScript library independent.
 
 ##How does pureGrid differ from other JavaScript grids
-pureGrid creates a clean, well formed HTML table with only the required number of rows and columns to occupy your screen. It then scrolls your data (provided in a multidimensional array) in and out of view using the innerText property of each cell making it very fast and lightweight.
+pureGrid creates a clean, well formed HTML table with only the required number of rows and columns to occupy your screen. It then scrolls your data (provided in a multidimensional array) in and out of view using the innerText property of each cell making it very fast and lightweight. It uses "JavaScript only when ABSOLUTELY necessary". Therefore rather than rendering a separate table to lock the header row, we simply skip that row when scrolling. Likewise, pureGrid does not contain any window.onresize code, instead the re-sizing is left to the browser.
 
-pureGrid uses "JavaScript only when ABSOLUTELY necessary" (or what I like to call JowAn). Therefore rather than rendering a separate table to lock the header row, we simply skip that row when scrolling. Likewise, pureGrid does not contain any window.onresize code, instead the re-sizing is left to the browser.
+##How do I get started?
+Add the `puregrid.css` and `puregrid.js` references to your page. 
+```
+<link rel="stylesheet" type="text/css" href="styles/puregrid.css" />
+<script type="text/javascript" src="script/puregrid.js"></script>
+```
 
-##How do I get started
-Take a look at the index.html page included in the project. You can download the code and run this file to get a feel for how pureGrid works.
+Then add a `div` with a `class="puregrid"` to the body of your HTML where you would like the grid to be rendered. If you include a hidden input with `class="puregrid-data-url"` within your div, the pureGrid will request and load the data from that URL into your grid.
+
+```
+<div id="testGrid1" class="puregrid">
+	<input type="hidden" class="puregrid-data-url" value="data/data-500.js" />
+</div>
+```
+
+Ensure the URL set in your hidden input marked with `puregrid-data-url` returns a valid JsonP response containing your table configuration and data, for example:
+```
+pureGrid.bind("testGrid1", {
+	caption : '',
+	cols : 4,
+	rows : 4,
+	css: 'test-view',
+	firstRowIsHeader: true,
+	firstCoIsHeader: true,
+	selectableRows : true,
+	selectableCells: true,
+	editable : true,
+	dataTypes : ['','^\\w+$',['one','two','three'],''],
+	data : [
+		["","A","B","C","D"],
+		[1, "A1", "B1", "C1", "D1"],
+		[2, "A2", "B2", "C2", "D2"],
+		[3, "A3", "B3", "C3", "D3"]
+	]
+});
+```
+
+That's it, you now have an editable grid.
+
+##Demo
+For now, take a look at the index.html page included in the project. You can download the code and run this file to get a feel for how pureGrid works.
 
 I will be adding documentation and examples over the next couple of weeks.
