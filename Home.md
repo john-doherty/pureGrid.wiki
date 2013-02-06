@@ -44,9 +44,22 @@ pureGrid.bind("testGrid1", {
 	]
 });
 ```
-
 That's it, you now have an editable _(or readonly)_ grid that can handle thousands of rows.
 
+##How do I set the width of a column?
+All visual aspects of the grid are controller via CSS. Each column is rendered with an associated `col` tag assigned with a class name of `puregrid-col2` for column 2, `puregrid-col3` for column 3 and so on. So to set the width of a particular column, you would use the following CSS:
+
+```
+#testGrid1 .puregrid-col2 { width: 170px; }
+#testGrid1 .puregrid-col3 { width: 40px; }
+```
+##How do I hook events?
+pureGrid uses the Publish–Subscribe pattern, whereby to you subscribe to an event and and receive a callback when the event executes. This allows you to provide multiple event handlers for the same event in multiple locations. For Example:
+```
+pureGrid.event.subscribe('onready', function(){
+	alert('ready!');
+});
+```
 ##Demo
 **Please keep in mind this is still in a prototype state:** http://puregrid.johndoherty.info/
 
