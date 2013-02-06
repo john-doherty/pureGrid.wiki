@@ -54,7 +54,7 @@ All visual aspects of the grid are controller via CSS. Each column is rendered w
 #testGrid1 .puregrid-col3 { width: 40px; }
 ```
 ##How do I hook events?
-pureGrid uses the Publish–Subscribe pattern, whereby to you subscribe to an event and and receive a callback when the event executes. This allows you to provide multiple event handlers for the same event in multiple locations. For Example:
+pureGrid uses the Publish–Subscribe pattern, whereby you subscribe to an event and and receive a callback when the event fires. This allows you to provide multiple event handlers for the same event in multiple locations. For Example:
 ```
 pureGrid.event.subscribe('onready', function(){
 	alert('ready!');
