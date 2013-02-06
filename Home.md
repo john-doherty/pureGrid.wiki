@@ -48,7 +48,7 @@ pureGrid.bind("testGrid1", {
 That's it, you now have an editable _(or readonly)_ grid that can handle thousands of rows.
 
 ##Demo
-**Please keep in mind this is still in prototype phase** http://puregrid.johndoherty.info/
+**Please keep in mind this is still in a prototype state:** http://puregrid.johndoherty.info/
 
 ##Documentation 
 I will be adding documentation and examples over the next couple of weeks as well as a series of bug fixes and missing features.
