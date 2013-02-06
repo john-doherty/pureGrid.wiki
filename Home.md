@@ -25,7 +25,7 @@ Then add a `div` with a `class="puregrid"` to the body of your HTML where you wo
 
 Ensure your `puregrid-data-url` returns a valid JsonP response containing your desired table configuration and data, for example:
 ```
-pureGrid.bind("testGrid1", {
+pureGrid.bind('testGrid1', {
 	caption : '',
 	cols : 4,
 	rows : 4,
@@ -37,10 +37,10 @@ pureGrid.bind("testGrid1", {
 	editable : true,
 	dataTypes : ['','^\\w+$',['one','two','three'],''],
 	data : [
-		["","A","B","C","D"],
-		[1, "A1", "B1", "C1", "D1"],
-		[2, "A2", "B2", "C2", "D2"],
-		[3, "A3", "B3", "C3", "D3"]
+		['','A','B','C','D'],
+		['1', 'A1', 'B1', 'C1', 'D1'],
+		['2', 'A2', 'B2', 'C2', 'D2'],
+		['3', 'A3', 'B3', 'C3', 'D3']
 	]
 });
 ```
